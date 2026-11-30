@@ -1,6 +1,7 @@
 namespace: SprykerTest
 include:
     - tests/SprykerTest/Zed/ProductSetPageSearch
+    - tests/SprykerTest/Client/ProductSetPageSearch
 paths:
     tests: tests
     output: tests/_output

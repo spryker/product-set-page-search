@@ -12,6 +12,8 @@ use Generated\Shared\Search\PageIndexMap;
 use Spryker\Client\Search\Plugin\Elasticsearch\ResultFormatter\AbstractElasticsearchResultFormatterPlugin;
 
 /**
+ * @deprecated Use {@link \Spryker\Client\ProductSetPageSearch\Plugin\SearchElasticsearch\ResultFormatter\ProductSetPageSearchListResultFormatterPlugin} instead.
+ *
  * @method \Spryker\Client\ProductSetPageSearch\ProductSetPageSearchFactory getFactory()
  */
 class ProductSetPageSearchListResultFormatterPlugin extends AbstractElasticsearchResultFormatterPlugin

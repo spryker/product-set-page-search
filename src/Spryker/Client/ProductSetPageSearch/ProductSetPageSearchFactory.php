@@ -9,6 +9,8 @@ namespace Spryker\Client\ProductSetPageSearch;
 
 use Spryker\Client\Kernel\AbstractFactory;
 use Spryker\Client\ProductSetPageSearch\Plugin\Elasticsearch\Query\ProductSetPageSearchListQueryPlugin;
+use Spryker\Client\ProductSetPageSearch\ResultFormatter\ProductSetPageSearchListResultFormatter;
+use Spryker\Client\ProductSetPageSearch\ResultFormatter\ProductSetPageSearchListResultFormatterInterface;
 
 class ProductSetPageSearchFactory extends AbstractFactory
 {
@@ -59,5 +61,10 @@ class ProductSetPageSearchFactory extends AbstractFactory
     public function getProductSetStorageClient()
     {
         return $this->getProvidedDependency(ProductSetPageSearchDependencyProvider::CLIENT_PRODUCT_SET_STORAGE);
+    }
+
+    public function createProductSetPageSearchListResultFormatter(): ProductSetPageSearchListResultFormatterInterface
+    {
+        return new ProductSetPageSearchListResultFormatter($this->getProductSetStorageClient());
     }
 }

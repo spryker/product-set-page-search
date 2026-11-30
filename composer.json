@@ -30,13 +30,15 @@
         "spryker/product": "*",
         "spryker/propel": "*",
         "spryker/queue": "*",
+        "spryker/search-elasticsearch": "*",
         "spryker/store": "*",
         "spryker/testify": "*"
     },
     "suggest": {
         "spryker/elastica": "If you want to use Elasticsearch queries, minimum required version: 3.0.0",
+        "spryker/event": "If you want to use Event plugins, minimum required version: 2.1.0",
         "spryker/glossary": "For optional ProductImageAlternativeText feature, minimal required version is 3.16.0",
-        "spryker/event": "If you want to use Event plugins, minimum required version: 2.1.0"
+        "spryker/search-elasticsearch": "If you want to use search plugins."
     },
     "autoload": {
         "psr-4": {
